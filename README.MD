@@ -1,6 +1,6 @@
-# MCP Shopping List
+# MCP Match List
 
-A Spring Boot application that demonstrates a shopping list service with Model Context Protocol (MCP) server integration and Spring AI capabilities.
+A Spring Boot application that demonstrates a Match list service with Model Context Protocol (MCP) server integration and Spring AI capabilities.
 
 ## Project Overview
 
@@ -131,6 +131,11 @@ Edit `src/main/resources/application.properties` to modify application settings:
 ```properties
 # Server port (default: 8080)
 server.port=8080
+spring.application.name=mcp_shopping_list
+spring.main.banner-mode=off
+logging.level.root=INFO
+logging.file.name=mcp-server.log
+logging.pattern.console=%d{yyyy-MM-dd HH:mm:ss} - %msg%n
 
 # Application name
 spring.application.name=mcp_shopping_list
@@ -199,7 +204,7 @@ mvn clean package -DskipTests
 
 ## Next Steps
 
-1. Implement shopping list business logic
+1. Implement match list business logic
 2. Add database integration (JPA/Hibernate)
 3. Create REST endpoints for CRUD operations
 4. Add authentication and authorization
